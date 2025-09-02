@@ -1,0 +1,3 @@
+symbol,side,qty_lots,units,entry_type,entry_price,sl_type,sl_trigger,product,exchange,status
+NIFTY24SEPFUT,BUY,2,100,MARKET,MARKET,SL-M,24075.0,INTRADAY,NSE,DRY-RUN
+NIFTY24SEPFUT,BUY,2,100,MARKET,MARKET,SL-M,24075.0,INTRADAY,NSE,DRY-RUN
